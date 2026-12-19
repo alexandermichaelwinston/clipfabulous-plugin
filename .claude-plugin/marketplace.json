@@ -1,0 +1,27 @@
+{
+  "name": "clipfabulous",
+  "owner": {
+    "name": "ClipFabulous",
+    "url": "https://clipfabulous.com"
+  },
+  "metadata": {
+    "description": "Official ClipFabulous plugins for Claude.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "clipfabulous",
+      "source": "./plugins/clipfabulous",
+      "description": "Create product images and short videos, swap outfits in clips, and download your creations with your ClipFabulous account, right from Claude.",
+      "version": "1.0.0",
+      "author": {
+        "name": "ClipFabulous",
+        "url": "https://clipfabulous.com"
+      },
+      "homepage": "https://clipfabulous.com/connector-guide.html",
+      "license": "MIT",
+      "keywords": ["video", "images", "marketing", "product-photos", "social-media"],
+      "category": "productivity"
+    }
+  ]
+}
