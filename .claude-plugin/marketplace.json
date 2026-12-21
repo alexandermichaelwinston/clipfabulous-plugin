@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Official ClipFabulous plugins for Claude.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -21,6 +21,20 @@
       "homepage": "https://clipfabulous.com/connector-guide.html",
       "license": "MIT",
       "keywords": ["video", "images", "marketing", "product-photos", "social-media"],
+      "category": "productivity"
+    },
+    {
+      "name": "clipfabulous-social",
+      "source": "./plugins/clipfabulous-social",
+      "description": "Plan, rotate and schedule posts, Reels and Shorts across unlimited Facebook Pages, Instagram, TikTok and YouTube with your ClipFabulous content calendar, right from Claude.",
+      "version": "1.0.0",
+      "author": {
+        "name": "ClipFabulous",
+        "url": "https://clipfabulous.com"
+      },
+      "homepage": "https://clipfabulous.com/connector-guide.html",
+      "license": "MIT",
+      "keywords": ["social-media", "content-calendar", "publishing", "facebook", "instagram", "tiktok", "youtube", "scheduling"],
       "category": "productivity"
     }
   ]
